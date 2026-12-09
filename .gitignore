@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+.expo/
+.vite/
+.env
+.env.local
+.env.*.local
+*.env
+!.env.example
+*.pem
+*.key
+*.keystore
+*.jks
+*.log
+.DS_Store

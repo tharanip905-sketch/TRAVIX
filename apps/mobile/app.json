@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "TRAVIX",
+    "slug": "travix",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#020024"
+    },
+    "android": {
+      "package": "com.travix.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#020024"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-sqlite",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "TRAVIX uses your GPS location only when you open GPS Navigation and request directions."
+        }
+      ]
+    ]
+  }
+}

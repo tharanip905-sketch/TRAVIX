@@ -1,0 +1,19 @@
+{
+  "name": "travix-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TRAVIX - Convert • Calculate • Navigate",
+  "workspaces": [
+    "packages/*",
+    "apps/web"
+  ],
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node@^4.35.0"
+  },
+  "scripts": {
+    "dev:web": "npm --workspace=@travix/web run dev",
+    "build:web": "npm --workspace=@travix/web run build",
+    "test:shared": "node packages/shared/tests/run-tests.mjs",
+    "start:mobile": "npm --workspace=@travix/mobile run start"
+  }
+}

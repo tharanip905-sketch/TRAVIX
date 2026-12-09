@@ -1,0 +1,19 @@
+{
+  "name": "@travix/shared",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./units": "./src/units/index.js",
+    "./currency": "./src/currency/index.js",
+    "./calculator": "./src/calculator/index.js",
+    "./tools": "./src/tools/index.js",
+    "./finance": "./src/finance/index.js",
+    "./math": "./src/math/index.js",
+    "./themes": "./src/themes/index.js"
+  },
+  "scripts": {
+    "test": "node tests/run-tests.mjs"
+  }
+}
