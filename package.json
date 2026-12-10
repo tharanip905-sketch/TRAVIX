@@ -11,6 +11,8 @@
     "rollup": "npm:@rollup/wasm-node@^4.35.0"
   },
   "scripts": {
+    "dev": "npm --workspace=@travix/web run dev",
+    "build": "npm --workspace=@travix/web run build",
     "dev:web": "npm --workspace=@travix/web run dev",
     "build:web": "npm --workspace=@travix/web run build",
     "test:shared": "node packages/shared/tests/run-tests.mjs",

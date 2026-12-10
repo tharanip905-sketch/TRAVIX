@@ -7,11 +7,17 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
+  root: __dirname,
+  base: '/',
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
       '@travix/shared': path.resolve(__dirname, '../../packages/shared/src'),
     },
+  },
+  build: {
+    outDir: 'dist',
+    emptyOutDir: true,
   },
   server: {
     port: 5173,
