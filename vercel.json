@@ -1,6 +1,8 @@
 {
-  "installCommand": "npm install",
-  "buildCommand": "npm run build:web",
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm install --include=optional",
+  "buildCommand": "npm --workspace=@travix/web run build",
   "outputDirectory": "apps/web/dist",
   "rewrites": [
     {
